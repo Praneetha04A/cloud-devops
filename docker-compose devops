@@ -1,1 +1,66 @@
+services:
 
+  api:
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: cloud-native-api
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      APP_ENV: development
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+
+    depends_on:
+      redis:
+        condition: service_healthy
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"
+
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+
+  redis:
+
+    image: redis:7-alpine
+
+    container_name: cloud-redis
+
+    ports:
+      - "6379:6379"
+
+    volumes:
+      - redis_data:/data
+
+    command: redis-server --appendonly yes
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        - CMD
+        - redis-cli
+        - ping
+
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+
+volumes:
+
+  redis_data:
