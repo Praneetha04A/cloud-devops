@@ -1,1 +1,24 @@
+# =====================================
+# CLOUD DEVOPS DEVELOPMENT DEPENDENCIES
+# =====================================
+
+-r requirements.txt
+
+# Testing Framework
+pytest>=8.0,<10.0
+
+# API Testing
+httpx>=0.27,<1.0
+
+# Code Formatting
+black>=24.0
+
+# Code Quality
+flake8>=7.0
+
+# Test Coverage
+pytest-cov>=5.0
+
+# YAML Validation
+PyYAML>=6.0"""
 
