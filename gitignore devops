@@ -1,1 +1,63 @@
+# =====================================
+# CLOUD DEVOPS PROJECT
+# =====================================
 
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker
+.docker/
+
+# Kubernetes local files
+.kube/
+kubeconfig
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# Generated reports
+reports/
+
+# Local data
+data/
