@@ -1,1 +1,69 @@
+apiVersion: apps/v1
 
+kind: Deployment
+
+metadata:
+  name: cloud-native-api
+
+  labels:
+    app: cloud-native-api
+
+spec:
+
+  replicas: 3
+
+  selector:
+    matchLabels:
+      app: cloud-native-api
+
+  template:
+
+    metadata:
+      labels:
+        app: cloud-native-api
+
+    spec:
+
+      containers:
+
+        - name: cloud-api
+
+          image: cloud-native-api:latest
+
+          imagePullPolicy: IfNotPresent
+
+          ports:
+            - containerPort: 8000
+
+          env:
+            - name: APP_ENV
+              value: "production"
+
+            - name: PORT
+              value: "8000"
+
+          resources:
+
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+
+            limits:
+              memory: "512Mi"
+              cpu: "500m"
+
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+
+            initialDelaySeconds: 5
+            periodSeconds: 10
+
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+
+            initialDelaySeconds: 15
+            periodSeconds: 20
