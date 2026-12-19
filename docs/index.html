@@ -1,4 +1,169 @@
 <!doctype html>
-<html>
-  <body><h1>Cloud DevOps</h1></body>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cloud-Native Deployment &amp; CI/CD Infrastructure</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #131b33;
+      --border: #25335c;
+      --text: #eef2ff;
+      --muted: #a5b4fc;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 2rem 1rem;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+    }
+    .meta {
+      color: var(--muted);
+      margin: 0 0 1.25rem;
+      font-size: 0.95rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+    .btn {
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.65rem 1.1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: #1b2647;
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #061021;
+      border-color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .card h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    ul {
+      margin: 0;
+      padding-left: 1.1rem;
+    }
+    li { margin-bottom: 0.35rem; }
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.5rem;
+    }
+    .chip {
+      font-size: 0.82rem;
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      background: #1b2647;
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 1.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="tag">May 2025 – July 2025</span>
+      <h1>Cloud-Native Deployment &amp; CI/CD Infrastructure</h1>
+      <p class="meta">Distributed application deployment, containerization, infrastructure-as-code, and automated delivery pipelines.</p>
+      <p>Built an end-to-end DevOps workflow combining multi-stage Docker images, Kubernetes manifests, Terraform provisioning, and automated CI/CD checks for repeatable releases.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/Praneetha04A/cloud-devops">View Repository</a>
+        <a class="btn" href="https://github.com/Praneetha04A/cloud-devops/blob/main/README.md">Read Architecture</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Containerization</h2>
+        <ul>
+          <li>Multi-stage <code>Dockerfile</code> and <code>Dockerfile.prod</code> builds</li>
+          <li>Environment-safe <code>.gitignore</code> and artifact hygiene</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Orchestration</h2>
+        <ul>
+          <li>Kubernetes deployment &amp; service manifests (<code>api-deployment.yaml</code>, <code>api-service.yaml</code>)</li>
+          <li>Modular <code>terraform/</code> infrastructure definitions</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Automation &amp; CI/CD</h2>
+        <ul>
+          <li>Automated pipeline definitions (<code>Jenkinsfile</code>, <code>ci-cd.yml</code>)</li>
+          <li>Repeatable build, validation, and rollout stages</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card" style="margin-top: 1rem;">
+      <h2>Core Stack</h2>
+      <div class="stack">
+        <span class="chip">Docker</span>
+        <span class="chip">Kubernetes</span>
+        <span class="chip">Terraform</span>
+        <span class="chip">Jenkins</span>
+        <span class="chip">GitHub Actions</span>
+        <span class="chip">YAML</span>
+      </div>
+    </section>
+
+    <footer>Praneetha04A &middot; cloud-devops</footer>
+  </main>
+</body>
 </html>
